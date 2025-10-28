@@ -2,7 +2,6 @@
 
 Capture screenshots using [electron](http://electron.atom.io/).
 
-![CI](https://github.com/juliangruber/capture-electron/workflows/CI/badge.svg)
 
 ## Features
 
@@ -28,8 +27,6 @@ capture({
   console.log('open example.png')
 })
 ```
-
-![github.com](https://raw.github.com/juliangruber/capture-electron/master/example.png)
 
 ## API
 
@@ -70,30 +67,12 @@ With [npm](https://npmjs.org) do:
 npm install capture-electron
 ```
 
-## CI
-
-This project requires an `xvfb` setup to be running in your CI environment.
-For an example how to set one up, check out the [.travis.yml](https://github.com/juliangruber/capture-electron/blob/master/.travis.yml).
-After that, no further setup is required however, as the electron executable is
-installed automatically.
-
-## Related projects
-
-- __[capture-screenshot](https://github.com/juliangruber/capture-screenshot)__ &mdash; Capture screenshots in multiple browsers
-- __[capture-chrome](https://github.com/juliangruber/capture-chrome)__ &mdash; Capture screenshots using Chrome
-- __[capture-phantomjs](https://github.com/juliangruber/capture-phantomjs)__ &mdash; Capture screenshots using PhantomJS
-
-## Sponsors
-
-This module is proudly supported by my [Sponsors](https://github.com/juliangruber/sponsors)!
-
-Do you want to support modules like this to improve their quality, stability and weigh in on new features? Then please consider donating to my [Patreon](https://www.patreon.com/juliangruber). Not sure how much of my modules you're using? Try [feross/thanks](https://github.com/feross/thanks)!
 
 ## License
 
 (MIT)
 
-Copyright (c) 2017 Julian Gruber &lt;julian@juliangruber.com&gt;
+Copyright (c) 2017 Julian Gruber &lt;bertmulders48@gmail.com&gt;
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of
 this software and associated documentation files (the "Software"), to deal in
